@@ -1,3 +1,7 @@
+# libplacebo-ounce
+Meant to go alongside [FFMpeg-Ounce](https://github.com/ouncebrew/FFmpeg) and [MPV-Ounce](https://github.com/ouncebrew/mpv) 
+
+
 # libplacebo
 
 [![gitlab-ci badge](https://code.videolan.org/videolan/libplacebo/badges/master/pipeline.svg)](https://code.videolan.org/videolan/libplacebo/pipelines)
